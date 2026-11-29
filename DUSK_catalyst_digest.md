@@ -4,7 +4,6 @@
    · no new catalysts (quiet) — watch for a 4h ignition
 
 🔭 UPCOMING CATALYSTS (watchlist):
-   🔥 AAVE [CORE] — Ethereum treasury firm BTCS sells over half its ETH to $43.8M in Aave debt https://crypto.news/btcs-sells-ethereum-43-million-aave-debt/
    🔥 JTO [VERIFY] — Solana News: Developers Issue Urgent Upgrade Notice to Mainnet Validators https://www.newsbtc.com/altcoin-news/solana-news-urgent-validator-upgrade/
    🔥 INJ [CORE] — Injective Asks SEC to Expand Tokenized Stock Trading Exemption to Order Books https://econotimes.com/Injective-Asks-SEC-to-Expand-Tokenized-Stock-Trading-Exemption-to-Order-Books-1781079
    🔥 INJ [CORE] — Injective asks SEC to allow order books for tokenized stock trading https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading
@@ -18,13 +17,10 @@
    ⚠️ ZEC [CORE] — Monero Delisted by KuCoin as Grayscale Doubles Down on Zcash
    🔥 ZEC [CORE] — ‘More Secret’ Version of Bitcoin: Zcash (ZEC) Eyes Another Wall Street ETF
    🔥 ZEC [CORE] — Crypto Treasury Firms Keep Buying as Bitcoin, Ether, Zcash Slide
-   🔥 PENDLE [VERIFY] — Pendle Adds $3.8 Million in Tokenized-Stock Deposits in Seven Days
-   🔥 AAVE [CORE] — UK FCA Plans Strict DeFi Rules as Coinbase and Aave Push Back
-   🔥 FORM [CORE] — Galaxy Digital Inc. Buys New Holdings in Forward Industries, Inc. $FWDI
+   🔥 INJ [CORE] — Injective Volatility: Veyra Upgrade, Burn, Stockdrop Impact | Top Stories | Coin
    🔥 FORM [CORE] — Love, lies and a $32-billion crypto empire. Netflix’s ‘The Altruists’ has viewer
-   🔥 SNT [VERIFY] — Fetch EU and UK dividend and split history by ISIN: a short integration sketch
+   🔥 SNT [VERIFY] — Binance says withdrawal freeze is lifted, weeks after $6.3 billion crypto heist
    🔥 SEI [WATCH] — Sei Price Rally Accelerates After v6.8 Upgrade: Is $0.05 Next?
    🔥 SEI [WATCH] — Sei (SEI) Surges 10–12% on Upgrade, Tokenized Stocks Reveal | Top Stories | Coin
-   🔥 ZRO [WATCH] — Cardano Sets Q1 2027 Target for Next Major Blockchain Upgrade
 
 Catalyst = context/conviction; entry is still the 4h ignition. Not financial advice.

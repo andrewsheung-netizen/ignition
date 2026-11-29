@@ -1605,3 +1605,5 @@
 2026-11-29 | FORM | 🔥 | RECENT | Galaxy Digital Inc. Buys New Holdings in Forward Industries, Inc. $FWDI | https://www.marketbeat.com/instant-alerts/filing-galaxy-digital-inc-buys-new-holdings-in-forward-industries-inc-fwdi-2026-11-28/
 2026-11-29 | SNT | 🔥 | RECENT | Fetch EU and UK dividend and split history by ISIN: a short integration sketch | https://dev.to/hpfdevries/fetch-eu-and-uk-dividend-and-split-history-by-isin-a-short-integration-sketch-2hl1
 2026-11-29 | SEI | 🔥 | RECENT | Sei (SEI) Surges 10–12% on Upgrade, Tokenized Stocks Reveal | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0947a18a1daa09b20f7615/
+2026-11-29 | INJ | 🔥 | RECENT | Injective Volatility: Veyra Upgrade, Burn, Stockdrop Impact | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0adfe6a4fac528ed934a57/
+2026-11-29 | SEI | 🔥 | RECENT | Sei (SEI) Surges 10–12% on Upgrade, Tokenized Stocks Reveal | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0947a18a1daa09b20f7615/
