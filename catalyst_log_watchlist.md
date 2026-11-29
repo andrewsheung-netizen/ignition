@@ -1601,3 +1601,7 @@
 2026-11-28 | ZRO | 🔥 | UPCOMING | LayerZero’s Biggest Launch Is Days Away – Can ZRO Price Finally Break Its Downtrend? | https://coinpedia.org/price-analysis/layerzeros-biggest-launch-is-days-away-can-zro-price-finally-break-its-downtrend/
 2026-11-28 | ZRO | 🔥 | RECENT | Cardano Sets Q1 2027 Target for Next Major Blockchain Upgrade | https://coingape.com/cardano-sets-q1-2027-target-for-next-major-blockchain-upgrade/
 2026-11-28 | ZRO | 🔥 | UPCOMING | ZRO Gains 3.75% as Genesis Validators, Mainnet Launch Loom | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b082e5e8a1daa09b20e6822/
+2026-11-29 | JTO | 🔥 | UPCOMING | Solana News: Developers Issue Urgent Upgrade Notice to Mainnet Validators | https://www.newsbtc.com/altcoin-news/solana-news-urgent-validator-upgrade/
+2026-11-29 | FORM | 🔥 | RECENT | Galaxy Digital Inc. Buys New Holdings in Forward Industries, Inc. $FWDI | https://www.marketbeat.com/instant-alerts/filing-galaxy-digital-inc-buys-new-holdings-in-forward-industries-inc-fwdi-2026-11-28/
+2026-11-29 | SNT | 🔥 | RECENT | Fetch EU and UK dividend and split history by ISIN: a short integration sketch | https://dev.to/hpfdevries/fetch-eu-and-uk-dividend-and-split-history-by-isin-a-short-integration-sketch-2hl1
+2026-11-29 | SEI | 🔥 | RECENT | Sei (SEI) Surges 10–12% on Upgrade, Tokenized Stocks Reveal | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0947a18a1daa09b20f7615/
