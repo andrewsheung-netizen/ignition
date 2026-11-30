@@ -1607,3 +1607,5 @@
 2026-11-29 | SEI | 🔥 | RECENT | Sei (SEI) Surges 10–12% on Upgrade, Tokenized Stocks Reveal | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0947a18a1daa09b20f7615/
 2026-11-29 | INJ | 🔥 | RECENT | Injective Volatility: Veyra Upgrade, Burn, Stockdrop Impact | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0adfe6a4fac528ed934a57/
 2026-11-29 | SEI | 🔥 | RECENT | Sei (SEI) Surges 10–12% on Upgrade, Tokenized Stocks Reveal | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0947a18a1daa09b20f7615/
+2026-11-30 | FORM | 🔥 | RECENT | Philadelphia Financial Management of San Francisco LLC Makes New Investment in Robinhood M | https://www.dailypolitical.com/2026/11/29/philadelphia-financial-management-of-san-francisco-llc-makes-new-investment-in-robinhood-markets-inc-hood.html
+2026-11-30 | STX | ⚠️ | RECENT | Is Claude Code Killing AI Agents? The Hacker News Deep Dive | https://dev.to/claudecraftai/is-claude-code-killing-ai-agents-the-hacker-news-deep-dive-564i
