@@ -1609,3 +1609,7 @@
 2026-11-29 | SEI | 🔥 | RECENT | Sei (SEI) Surges 10–12% on Upgrade, Tokenized Stocks Reveal | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0947a18a1daa09b20f7615/
 2026-11-30 | FORM | 🔥 | RECENT | Philadelphia Financial Management of San Francisco LLC Makes New Investment in Robinhood M | https://www.dailypolitical.com/2026/11/29/philadelphia-financial-management-of-san-francisco-llc-makes-new-investment-in-robinhood-markets-inc-hood.html
 2026-11-30 | STX | ⚠️ | RECENT | Is Claude Code Killing AI Agents? The Hacker News Deep Dive | https://dev.to/claudecraftai/is-claude-code-killing-ai-agents-the-hacker-news-deep-dive-564i
+2026-12-01 | AAVE | 🔥 | UPCOMING | SBI Launches Solana Venture in Japan as Fidelity Adds New Tokens | https://us.headtopics.com/news/sbi-launches-solana-venture-in-japan-as-fidelity-adds-new-90300307
+2026-12-01 | JUP | 🔥 | UPCOMING | Ghost Labs: Private USDC on Solana Without SOL, and Our First Week on Mainnet | https://dev.to/ghostlabshq/ghost-labs-private-usdc-on-solana-without-sol-and-our-first-week-on-mainnet-581p
+2026-12-01 | FORM | 🔥 | RECENT | 450,277 Shares in Bitdeer Technologies Group $BTDR Acquired by Jump Financial LLC | https://www.tickerreport.com/banking-finance/13679044/450277-shares-in-bitdeer-technologies-group-btdr-acquired-by-jump-financial-llc.html
+2026-12-01 | USUAL | ⚠️ | RECENT | Anatomy of a Cascading Failure: Lessons from the Microsoft 365 Outage | https://dev.to/pradeep_kumar_bc4e7e9f7ec/anatomy-of-a-cascading-failure-lessons-from-the-microsoft-365-outage-29mh
