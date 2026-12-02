@@ -1622,3 +1622,8 @@
 2026-12-02 | JUP | 🔥 | RECENT | TVS Jupiter 125 ABS SXC Variant Launched At ₹96,900: Check Features And Specs | https://www.thedailyjagran.com/auto/news/tvs-jupiter-125-abs-sxc-variant-launched-at-rs-96900-check-features-and-specs-10338327
 2026-12-02 | GALA | 🔥 | UPCOMING | ether.fi (ETHFI) Surges 4.86% on OP Mainnet Migration | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0e395d7c23a5620deb9b1d/
 2026-12-02 | STX | 🔥 | RECENT | Claude Opus 4.7 Hidden Cost Increase: The Tokenizer Trap, Thinking Multiplier, and Lockout | https://dev.to/metechtech/claude-opus-47-hidden-cost-increase-the-tokenizer-trap-thinking-multiplier-and-lockout-nobody-373e
+2026-12-02 | ZEC | ⚠️ | RECENT | Zcash And Hyperliquid Rebound While Cardano Struggles Below Key Moving Averages | https://us.headtopics.com/news/zcash-and-hyperliquid-rebound-while-cardano-struggles-below-90364600
+2026-12-02 | INJ | 🔥 | UPCOMING | Injective (INJ) Launches CypherOS Testnet for Privacy in Blockchain Finance | https://blockchain.news/news/injective-cypheros-testnet-launch
+2026-12-02 | ALGO | 🔥 | RECENT | Algorand (ALGO) Integrates EVM Ecosystem with Multichain Wallet and Solidity Support | https://blockchain.news/news/algorand-evm-integration-wallet-solidity
+2026-12-02 | GALA | 🔥 | UPCOMING | ether.fi (ETHFI) Surges 4.86% on OP Mainnet Migration | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0e395d7c23a5620deb9b1d/
+2026-12-02 | POLYX | ⚠️ | UPCOMING | TechMediaBreaks – TruGolf Holdings, Inc. (NASDAQ: TRUG) Subsidiary Polymath Launches Confi | https://www.financialcontent.com/article/nnwire-2026-12-1-techmediabreaks-trugolf-holdings-inc-nasdaq-trug-subsidiary-polymath-launches-confidential-assets-on-polymesh-blockchain
