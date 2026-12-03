@@ -1645,3 +1645,17 @@
 2026-12-03 | GALA | 🔥 | UPCOMING | ether.fi (ETHFI) Surges 4.86% on OP Mainnet Migration | Top Stories | CoinMarketCap | https://coinmarketcap.com/top-stories/6b0e395d7c23a5620deb9b1d/
 2026-12-03 | SNT | ⚠️ | RECENT | A Nextcloud Add-On Was Hacked for a Month Before Anyone Got a CVE. Check Yours Today | https://dev.to/mango7777/a-nextcloud-add-on-was-hacked-for-a-month-before-anyone-got-a-cve-check-yours-today-4197
 2026-12-03 | STX | 🔥 | RECENT | Virtune AB (Publ) (“Virtune”) has completed the rebalancing for December 2026 of its Virtu | https://www.globenewswire.com/fr/news-release/2026/12/02/3413765/0/en/virtune-ab-publ-virtune-has-completed-the-rebalancing-for-december-2026-of-its-virtune-coinbase-50-index-etp.html
+2026-12-03 | WIF | 🔥 | RECENT | dogwifhat (WIF) Price Prediction: $0.13 Holds the Line as Binance Derivatives Lean Cautiou | https://blockchain.news/news/20261203-price-prediction-wif-013-holds-the-line-as-binance
+2026-12-03 | FET | 🔥 | RECENT | Fetch.ai (FET) Price Prediction: $0.12 holds, but Binance selling pressure keeps the rebou | https://blockchain.news/news/20261203-price-prediction-fet-012-holds-but-binance-selling-pressure
+2026-12-03 | PENDLE | 🔥 | RECENT | RWA on TON: real-world assets tokenization 2026 | https://dev.to/ton-adoption/rwa-on-ton-real-world-assets-tokenization-2026-8p1
+2026-12-03 | AAVE | 🔥 | RECENT | RWA on TON: real-world assets tokenization 2026 | https://dev.to/ton-adoption/rwa-on-ton-real-world-assets-tokenization-2026-8p1
+2026-12-03 | JUP | 🔥 | UPCOMING | Jupiter (JUP) Price Prediction: Price slips to $0.22 as Binance futures show sellers still | https://blockchain.news/news/20261203-price-prediction-price-jup-slips-to-022-as-binance-futures
+2026-12-03 | INJ | 🔥 | UPCOMING | Injective Opens First Public CypherOS Privacy Testnet | https://bitcoinworld.co.in/injective-cypheros-privacy-testnet/
+2026-12-03 | WLD | 🔥 | RECENT | Worldcoin (WLD) Price Prediction: $0.23 tests lower Bollinger support as Binance futures s | https://blockchain.news/news/20261203-price-prediction-wld-023-tests-lower-bollinger-support-as
+2026-12-03 | AVAX | 🔥 | RECENT | Tokenized Money Market Funds Find a Home on Avalanche | https://bitcoinworld.co.in/tokenized-money-market-funds-avalanche-collateral/
+2026-12-03 | GALA | 🔥 | RECENT | Gala Price Prediction: Neutral RSI, bearish momentum, and Binance traders still lean long | https://blockchain.news/news/20261203-price-prediction-gala-neutral-rsi-bearish-momentum-and-binance
+2026-12-03 | POLYX | 🔥 | RECENT | RWA on TON: real-world assets tokenization 2026 | https://dev.to/ton-adoption/rwa-on-ton-real-world-assets-tokenization-2026-8p1
+2026-12-03 | POLYX | 🔥 | UPCOMING | The Launch of Confidential Assets by Polymath Offers New Level of Privacy in Settlement of | https://www.financialcontent.com/article/nnwire-2026-12-2-the-launch-of-confidential-assets-by-polymath-offers-new-level-of-privacy-in-settlement-of-tokenized-assets
+2026-12-03 | RED | 🔥 | RECENT | RWA on TON: real-world assets tokenization 2026 | https://dev.to/ton-adoption/rwa-on-ton-real-world-assets-tokenization-2026-8p1
+2026-12-03 | ZRO | 🔥 | RECENT | Bybit's 30-day gainers, measured: FIGHT +514.9%, PIEVERSE +142.8%, ELSA +42.4% | https://dev.to/globalcryptoguide/bybits-30-day-gainers-measured-fight-5149-pieverse-1428-elsa-424-2pb4
+2026-12-03 | ZRO | ⚠️ | RECENT | ApeCoin exploit frees $9.87M in staked APE via LayerZero | https://bitcoinworld.co.in/apecoin-exploit-9-87-million-ape-layerzero/
