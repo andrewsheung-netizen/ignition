@@ -1,4 +1,4 @@
-📅 DUSK watchlist — catalyst brief 2026-12-03
+📅 DUSK watchlist — catalyst brief 2026-12-04
 
 ⭐ DUSK (CORE)
    · no new catalysts (quiet) — watch for a 4h ignition
@@ -26,7 +26,7 @@
    🔥 INJ [CORE] — Injective (INJ) Price Prediction: $5.95 tests support as Binance futures show ne
    🔥 WLD [CORE] — Worldcoin (WLD) Price Prediction: $0.23 tests lower Bollinger support as Binance
    🔥 WLD [CORE] — Worldcoin (WLD) Price Prediction: $0.24 pivot under pressure as bearish momentum
-   🔥 WLD [CORE] — OpenAI CEO's New Cryptocurrency Worldcoin Launched
    🔥 AVAX [CORE] — Tokenized Money Market Funds Find a Home on Avalanche
+   🔥 FORM [CORE] — Love, lies and a $32-billion crypto empire. Netflix’s ‘The Altruists’ has viewer
 
 Catalyst = context/conviction; entry is still the 4h ignition. Not financial advice.
