@@ -1659,3 +1659,7 @@
 2026-12-03 | RED | 🔥 | RECENT | RWA on TON: real-world assets tokenization 2026 | https://dev.to/ton-adoption/rwa-on-ton-real-world-assets-tokenization-2026-8p1
 2026-12-03 | ZRO | 🔥 | RECENT | Bybit's 30-day gainers, measured: FIGHT +514.9%, PIEVERSE +142.8%, ELSA +42.4% | https://dev.to/globalcryptoguide/bybits-30-day-gainers-measured-fight-5149-pieverse-1428-elsa-424-2pb4
 2026-12-03 | ZRO | ⚠️ | RECENT | ApeCoin exploit frees $9.87M in staked APE via LayerZero | https://bitcoinworld.co.in/apecoin-exploit-9-87-million-ape-layerzero/
+2026-12-04 | INJ | 🔥 | RECENT | Crypto Protocols Outline Post-Quantum Upgrades Following NSA Warning | https://us.headtopics.com/news/crypto-protocols-outline-post-quantum-upgrades-following-90419932
+2026-12-04 | ZRO | 🔥 | UPCOMING | Tether's USD₮ Launches on Zero Blockchain with Integrated Cross-Chain Tech | https://blockchain.news/news/tether-usdt-zero-blockchain-launch
+2026-12-04 | ZRO | ⚠️ | RECENT | ApeChain Exploit Mints 138M APE as Bitcoin Slides 10.3% | https://bitcoinworld.co.in/apechain-exploit-ape-138-million-bitcoin-slide/
+2026-12-04 | AXL | 🔥 | RECENT | Axelar proposes dropping 23 blockchain integrations | https://crypto.news/axelar-23-chain-integrations-governance-proposal/
