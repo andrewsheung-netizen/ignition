@@ -1672,3 +1672,7 @@
 2026-12-05 | AVAX | 🔥 | UPCOMING | Hashdex Multi-Asset ETF Expands to 14 Holdings | https://bitcoinworld.co.in/hashdex-nciq-etf-14-holdings/
 2026-12-05 | GALA | 🔥 | RECENT | Gala Price Prediction: Holding near $0.00132 as Binance spot volume stays light and future | https://blockchain.news/news/20261204-price-prediction-gala-holding-near-000132-as-binance-spot
 2026-12-05 | AXL | 🔥 | RECENT | Axelar tokenholders weigh ending 23 chain integrations | https://bitcoinworld.co.in/axelar-proposal-514-23-chain-integrations/
+2026-12-05 | ZEC | 🔥 | RECENT | 3 New Wallets Pull 9,189 ZEC Worth $7.79M From Wintermute and Binance | https://bitcoinworld.co.in/three-wallets-withdraw-9189-zec-wintermute-binance/
+2026-12-05 | ZEC | 🔥 | UPCOMING | Zcash Price Prediction: ZEC Eyes $1,300 as Developers Prepare to Ship Post-Quantum Upgrade | https://www.fxempire.com/forecasts/article/zcash-price-prediction-zec-eyes-1300-as-developers-prepare-to-ship-post-quantum-upgrade-1649754
+2026-12-05 | ALGO | 🔥 | UPCOMING | Algorand Slides 4.47% to $0.1025 in One-Hour Binance Snapshot | https://econotimes.com/Algorand-Slides-4-47-to-0-1025-in-One-Hour-Binance-Snapshot-1783365
+2026-12-05 | STX | 🔥 | RECENT | Stacks Plans April 2027 Post-Quantum Upgrade for Blocks and Assets | https://econotimes.com/Stacks-Plans-April-2027-Post-Quantum-Upgrade-for-Blocks-and-Assets-1783401
