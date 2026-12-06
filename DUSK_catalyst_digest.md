@@ -1,29 +1,21 @@
-📅 DUSK watchlist — catalyst brief 2026-12-05
+📅 DUSK watchlist — catalyst brief 2026-12-06
 
 ⭐ DUSK (CORE)
    · no new catalysts (quiet) — watch for a 4h ignition
 
 🔭 UPCOMING CATALYSTS (watchlist):
-   🔥 ZEC [CORE] — Zcash Price Prediction: ZEC Eyes $1,300 as Developers Prepare to Ship Post-Quant https://www.fxempire.com/forecasts/article/zcash-price-prediction-zec-eyes-1300-as-developers-prepare-to-ship-post-quantum-upgrade-1649754
-   🔥 JUP [CORE] — Jupiter (JUP) Price Prediction: Price slips to $0.22 as Binance futures show sel https://blockchain.news/news/20261203-price-prediction-price-jup-slips-to-022-as-binance-futures
-   🔥 AVAX [CORE] — Hashdex Multi-Asset ETF Expands to 14 Holdings https://bitcoinworld.co.in/hashdex-nciq-etf-14-holdings/
-   🔥 ALGO [CORE] — Algorand Slides 4.47% to $0.1025 in One-Hour Binance Snapshot https://econotimes.com/Algorand-Slides-4-47-to-0-1025-in-One-Hour-Binance-Snapshot-1783365
+   🔥 ZEC [CORE] — Zcash Gains 4.44% in Four Hours to Reach $835 on Binance https://econotimes.com/Zcash-Gains-4-44-in-Four-Hours-to-Reach-835-on-Binance-1783650
+   🔥 AAVE [CORE] — Ethereum treasury firm BTCS sells over half its ETH to $43.8M in Aave debt https://crypto.news/btcs-sells-ethereum-43-million-aave-debt/
+   🔥 GALA [VERIFY] — Trump Flaunts His Access to Putin and Xi to Impress Wealthy Investors, But His S https://atlantablackstar.com/2026/11/26/trump-flaunts-his-access-to-putin-and-xi-to-impress-wealthy-investors-but-his-show-and-tell-raises-uncomfortable-questions/
 
 📰 recent catalysts:
-   🔥 ZEC [CORE] — 3 New Wallets Pull 9,189 ZEC Worth $7.79M From Wintermute and Binance
    ⚠️ ZEC [CORE] — Monero Delisted by KuCoin as Grayscale Doubles Down on Zcash
    🔥 WIF [CORE] — dogwifhat (WIF) Price Prediction: $0.14 Holds as Binance Buyers Lean In Against 
-   🔥 WIF [CORE] — dogwifhat (WIF) Price Prediction: $0.13 Holds the Line as Binance Derivatives Le
    🔥 FET [CORE] — Fetch.ai (FET) Price Prediction: $0.12 holds as funding stays neutral and Binanc
-   🔥 FET [CORE] — Fetch.ai (FET) Price Prediction: $0.12 holds, but Binance selling pressure keeps
-   🔥 AAVE [CORE] — Aave raised EtherFi borrowing limits 64%, but can borrowers use them?
    🔥 INJ [CORE] — Injective (INJ) Price Prediction: $6.16 tests pivot support as Binance Futures d
-   🔥 INJ [CORE] — Crypto Protocols Outline Post-Quantum Upgrades Following NSA Warning
    🔥 WLD [CORE] — Worldcoin (WLD) Price Prediction: $0.23 tests support as Binance futures still l
-   🔥 WLD [CORE] — Worldcoin (WLD) Price Prediction: $0.23 tests lower Bollinger support as Binance
    🔥 GALA [VERIFY] — Gala Price Prediction: Holding near $0.00132 as Binance spot volume stays light 
-   🔥 GALA [VERIFY] — Gala Price Prediction: Neutral RSI, bearish momentum, and Binance traders still 
-   🔥 STX [WATCH] — Stacks Plans April 2027 Post-Quantum Upgrade for Blocks and Assets
+   🔥 SNT [VERIFY] — Binance says withdrawal freeze is lifted, weeks after $6.3 billion crypto heist
    🔥 AXL [WATCH] — Axelar tokenholders weigh ending 23 chain integrations
 
 Catalyst = context/conviction; entry is still the 4h ignition. Not financial advice.
