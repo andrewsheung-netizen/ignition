@@ -1678,3 +1678,7 @@
 2026-12-05 | STX | 🔥 | RECENT | Stacks Plans April 2027 Post-Quantum Upgrade for Blocks and Assets | https://econotimes.com/Stacks-Plans-April-2027-Post-Quantum-Upgrade-for-Blocks-and-Assets-1783401
 2026-12-06 | ZEC | 🔥 | UPCOMING | Zcash Gains 4.44% in Four Hours to Reach $835 on Binance | https://econotimes.com/Zcash-Gains-4-44-in-Four-Hours-to-Reach-835-on-Binance-1783650
 2026-12-06 | SNT | 🔥 | RECENT | Cutting multi-agent token burn: a board that costs 0 tokens, workers that disappear, and c | https://dev.to/xgbtxy/cutting-multi-agent-token-burn-a-board-that-costs-0-tokens-workers-that-disappear-and-checks-901
+2026-12-07 | ZEC | 🔥 | RECENT | Bitcoin Faces Institutional Uncertainty as Metaplanet Reconsiders Its Holdings, Coinbase A | https://www.tekedia.com/bitcoin-faces-institutional-uncertainty-as-metaplanet-reconsiders-its-holdings-coinbase-accelerates-quantum-security-and-zcash-surges/
+2026-12-07 | AVAX | 🔥 | RECENT | Avalanche (AVAX) Price Prediction: $5.41 price sits below key moving averages as Binance p | https://blockchain.news/news/20261206-price-prediction-price-avax-541-sits-below-key-moving-averages
+2026-12-07 | ALGO | 🔥 | UPCOMING | Algorand (ALGO) Fell 7.55% in Four-Hour Binance Window to $0.1249 | https://econotimes.com/Algorand-ALGO-Fell-7-55-in-Four-Hour-Binance-Window-to-0-1249-1783833
+2026-12-07 | ALGO | 🔥 | RECENT | Binance Spot Data Show Algorand (ALGO) at $0.1254 After Four-Hour Rise | https://econotimes.com/Binance-Spot-Data-Show-Algorand-ALGO-at-0-1254-After-Four-Hour-Rise-1783779
