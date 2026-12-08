@@ -1685,3 +1685,13 @@
 2026-12-07 | AAVE | 🔥 | UPCOMING | Aave (AAVE) Climbs to $84.48 in Four-Hour Binance Comparison | https://econotimes.com/Aave-AAVE-Climbs-to-84-48-in-Four-Hour-Binance-Comparison-1783901
 2026-12-07 | ALGO | 🔥 | UPCOMING | Algorand Rises 4.18% in Hourly Binance Reading to $0.127 | https://econotimes.com/Algorand-Rises-4-18-in-Hourly-Binance-Reading-to-0-127-1783937
 2026-12-07 | SNT | 🔥 | RECENT | Test Model Access as a Member Before You Widen the Group Grant | https://dev.to/odd_background_328/test-model-access-as-a-member-before-you-widen-the-group-grant-1h6h
+2026-12-08 | FET | 🔥 | RECENT | Fetch.ai (FET) Price Prediction: Binance shorts are paying longs as price tests $0.09 supp | https://blockchain.news/news/20261207-price-prediction-price-fet-binance-shorts-are-paying-longs-as
+2026-12-08 | AAVE | 🔥 | UPCOMING | Aave (AAVE) Gains 9.14% to $85.57 as Binance Futures Open Interest Falls | https://econotimes.com/Aave-AAVE-Gains-9-14-to-85-57-as-Binance-Futures-Open-Interest-Falls-1784084
+2026-12-08 | AVAX | 🔥 | RECENT | On-Chain Treasury Products Add Yield as Some Tokenized Bonds Offer $30 Minimums | https://econotimes.com/On-Chain-Treasury-Products-Add-Yield-as-Some-Tokenized-Bonds-Offer-30-Minimums-1784022
+2026-12-08 | ALGO | 🔥 | RECENT | Algorand Falls 7.81% on Binance Over Four Hours Despite 24-Hour Gain | https://econotimes.com/Algorand-Falls-7-81-on-Binance-Over-Four-Hours-Despite-24-Hour-Gain-1783986
+2026-12-08 | USUAL | ⚠️ | RECENT | A Panic In Search Of A Hack: Thoughts From The Cryptoverse | https://www.thefridaytimes.com/07-Dec-2026/panic-search-hack-thoughts-cryptoverse
+2026-12-08 | GALA | 🔥 | RECENT | Gala Price Prediction: Binance spot bounce meets bearish trend structure and heavy derivat | https://blockchain.news/news/20261207-price-prediction-gala-binance-spot-bounce-meets-bearish-trend
+2026-12-08 | XVG | ⚠️ | RECENT | A Panic In Search Of A Hack: Thoughts From The Cryptoverse | https://www.thefridaytimes.com/07-Dec-2026/panic-search-hack-thoughts-cryptoverse
+2026-12-08 | PORTAL | 🔥 | UPCOMING | Abay Bank launches digital loans, remittances, and remote onboarding | https://thepaypers.com/payments/news/abay-bank-launches-digital-loans-remittances-and-remote-onboarding
+2026-12-08 | SNT | 🔥 | UPCOMING | Malaysia Launches National Blockchain Policy, Targets Regional Hub Status By 2030 | https://www.businesstoday.com.my/2026/12/07/malaysia-launches-national-blockchain-policy-targets-regional-hub-status-by-2030/
+2026-12-08 | SEI | 🔥 | RECENT | Sei Price Prediction: Binance spot still sits below its key averages as derivatives show m | https://blockchain.news/news/20261207-price-prediction-sei-binance-spot-still-sits-below-its
