@@ -1695,3 +1695,6 @@
 2026-12-08 | PORTAL | 🔥 | UPCOMING | Abay Bank launches digital loans, remittances, and remote onboarding | https://thepaypers.com/payments/news/abay-bank-launches-digital-loans-remittances-and-remote-onboarding
 2026-12-08 | SNT | 🔥 | UPCOMING | Malaysia Launches National Blockchain Policy, Targets Regional Hub Status By 2030 | https://www.businesstoday.com.my/2026/12/07/malaysia-launches-national-blockchain-policy-targets-regional-hub-status-by-2030/
 2026-12-08 | SEI | 🔥 | RECENT | Sei Price Prediction: Binance spot still sits below its key averages as derivatives show m | https://blockchain.news/news/20261207-price-prediction-sei-binance-spot-still-sits-below-its
+2026-12-08 | ZEC | 🔥 | UPCOMING | Zcash Labs Targets Post-Quantum Testnet as NU8 Stays in Draft | https://econotimes.com/Zcash-Labs-Targets-Post-Quantum-Testnet-as-NU8-Stays-in-Draft-1784269
+2026-12-08 | ZEC | 🔥 | RECENT | Cypherpunk acquires 15MW Tennessee data center for Zcash mining | https://www.datacenterdynamics.com/en/news/cypherpunk-acquires-15mw-tennessee-data-center-for-zcash-mining/
+2026-12-08 | ALGO | 🔥 | RECENT | Long Liquidations Total $40,000 While Algorand Slides 4.14% on Binance | https://econotimes.com/Long-Liquidations-Total-40-000-While-Algorand-Slides-4-14-on-Binance-1784157
