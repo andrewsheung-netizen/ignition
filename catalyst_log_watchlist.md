@@ -1698,3 +1698,9 @@
 2026-12-08 | ZEC | 🔥 | UPCOMING | Zcash Labs Targets Post-Quantum Testnet as NU8 Stays in Draft | https://econotimes.com/Zcash-Labs-Targets-Post-Quantum-Testnet-as-NU8-Stays-in-Draft-1784269
 2026-12-08 | ZEC | 🔥 | RECENT | Cypherpunk acquires 15MW Tennessee data center for Zcash mining | https://www.datacenterdynamics.com/en/news/cypherpunk-acquires-15mw-tennessee-data-center-for-zcash-mining/
 2026-12-08 | ALGO | 🔥 | RECENT | Long Liquidations Total $40,000 While Algorand Slides 4.14% on Binance | https://econotimes.com/Long-Liquidations-Total-40-000-While-Algorand-Slides-4-14-on-Binance-1784157
+2026-12-09 | ZEC | 🔥 | RECENT | Zcash holds near $769 as ETF inflows hit $47 million | https://coinjournal.net/news/zcash-holds-near-769-as-etf-inflows-hit-47-million/
+2026-12-09 | FET | 🔥 | RECENT | Fetch.ai (FET) Price Prediction: Binance futures split stays bearish while spot price hugs | https://blockchain.news/news/20261208-price-prediction-price-fet-binance-futures-split-stays-bearish-while
+2026-12-09 | AAVE | 🔥 | RECENT | Aave Price Prediction: Price holds above $85.45 as Binance taker flow stays defensive | https://blockchain.news/news/20261208-price-prediction-price-aave-holds-above-8545-as-binance-taker
+2026-12-09 | JUP | 🔥 | UPCOMING | Jupiter (JUP) Price Prediction: Price slips to $0.20 as Binance futures stay mixed and spo | https://blockchain.news/news/20261208-price-prediction-price-jup-slips-to-020-as-binance-futures
+2026-12-09 | WLD | 🔥 | RECENT | Worldcoin (WLD) Price Prediction: $0.20 Holds Below the 20-Day Average as Binance Futures  | https://blockchain.news/news/20261208-price-prediction-wld-020-holds-below-the-20-day
+2026-12-09 | AVAX | 🔥 | RECENT | Which Blockchain Should a Financial Institution Use for Tokenization? A Six-Point Framewor | https://www.financemagnates.com/thought-leadership/which-blockchain-should-a-financial-institution-use-for-tokenization-a-six-point-framework/
