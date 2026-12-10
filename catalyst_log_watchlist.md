@@ -1723,3 +1723,8 @@
 2026-12-10 | AVAX | 🔥 | RECENT | Avalanche Reports C-Chain Tokenized Value Above $1.5 Billion | https://econotimes.com/Avalanche-Reports-C-Chain-Tokenized-Value-Above-1-5-Billion-1784644
 2026-12-10 | FORM | 🔥 | UPCOMING | Cloudflare and Nebius Form Partnership to Secure and Scale Enterprise AI Production | https://itdigest.com/cloud-computing-mobility/cloudflare-and-nebius-form-partnership-to-secure-and-scale-enterprise-ai-production/
 2026-12-10 | POLYX | ⚠️ | RECENT | Investornewsbreaks Trugolf Holdings Inc. (NASDAQ: TRUG) Subsidiary Unveils New Technology  | https://menafn.com/1112085663/Investornewsbreaks-Trugolf-Holdings-Inc-NASDAQ-TRUG-Subsidiary-Unveils-New-Technology-For-Secure-Digital-Asset-Transfers
+2026-12-10 | ZEC | 🔥 | RECENT | Crypto News Today: Bitcoin Inflow, GameStop Exits BTC Treasury, Zcash Holds Above USD 750 | https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-inflow-gamestop-exits-btc-treasury-zcash-holds-above-usd-750
+2026-12-10 | AVAX | 🔥 | RECENT | JD Technology Partners with Avalanche for Blockchain Supply Chain Applications | https://blockchain.news/news/jd-technology-avalanche-supply-chain
+2026-12-10 | AVAX | 🔥 | RECENT | Upbit lists JOE for spot trading on BTC and USDT markets | https://cryptonews.mobile/news/upbit-lists-joe-btc-usdt-markets
+2026-12-10 | AVAX | 🔥 | RECENT | CertiK’s new post-quantum tracker lists Stellar first | https://thenextweb.com/news/certik-post-quantum-tracker-stellar-first
+2026-12-10 | SNT | ⚠️ | RECENT | Addressing Terraform Cloud Outage, State File Exposure Risks, and HashiCorp Communication  | https://dev.to/maricode/addressing-terraform-cloud-outage-state-file-exposure-risks-and-hashicorp-communication-gaps-40l7
