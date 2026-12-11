@@ -1728,3 +1728,8 @@
 2026-12-10 | AVAX | 🔥 | RECENT | Upbit lists JOE for spot trading on BTC and USDT markets | https://cryptonews.mobile/news/upbit-lists-joe-btc-usdt-markets
 2026-12-10 | AVAX | 🔥 | RECENT | CertiK’s new post-quantum tracker lists Stellar first | https://thenextweb.com/news/certik-post-quantum-tracker-stellar-first
 2026-12-10 | SNT | ⚠️ | RECENT | Addressing Terraform Cloud Outage, State File Exposure Risks, and HashiCorp Communication  | https://dev.to/maricode/addressing-terraform-cloud-outage-state-file-exposure-risks-and-hashicorp-communication-gaps-40l7
+2026-12-11 | ZEC | 🔥 | RECENT | Zcash ETF Comparison Uses Market Value as the Main Measure | https://econotimes.com/Zcash-ETF-Comparison-Uses-Market-Value-as-the-Main-Measure-1785082
+2026-12-11 | FET | 🔥 | UPCOMING | Fetch.ai (FET) Price Prediction: Tests $0.10 resistance as ASI Chain testnet goes live, bu | https://blockchain.news/news/20261210-price-prediction-fet-tests-010-resistance-as-asi-chain
+2026-12-11 | AAVE | 🔥 | RECENT | Aave Price Prediction: $93.70 rebound tests $96.38 resistance as Binance buying turns posi | https://blockchain.news/news/20261210-price-prediction-aave-9370-rebound-tests-9638-resistance-as
+2026-12-11 | JUP | 🔥 | RECENT | Jupiter (JUP) Price Prediction: $0.21 tests resistance as Binance flows turn mixed | https://blockchain.news/news/20261210-price-prediction-jup-021-tests-resistance-as-binance-flows
+2026-12-11 | AVAX | 🔥 | RECENT | Avalanche Gains 1.26% as Binance Futures Accounts Skew Long | https://econotimes.com/Avalanche-Gains-1-26-as-Binance-Futures-Accounts-Skew-Long-1785123
