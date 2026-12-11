@@ -1733,3 +1733,12 @@
 2026-12-11 | AAVE | 🔥 | RECENT | Aave Price Prediction: $93.70 rebound tests $96.38 resistance as Binance buying turns posi | https://blockchain.news/news/20261210-price-prediction-aave-9370-rebound-tests-9638-resistance-as
 2026-12-11 | JUP | 🔥 | RECENT | Jupiter (JUP) Price Prediction: $0.21 tests resistance as Binance flows turn mixed | https://blockchain.news/news/20261210-price-prediction-jup-021-tests-resistance-as-binance-flows
 2026-12-11 | AVAX | 🔥 | RECENT | Avalanche Gains 1.26% as Binance Futures Accounts Skew Long | https://econotimes.com/Avalanche-Gains-1-26-as-Binance-Futures-Accounts-Skew-Long-1785123
+2026-12-11 | ZEC | 🔥 | RECENT | Quantum Panic Spreads: Coinbase And Binance Rush Bitcoin Into Hiding | https://www.zerohedge.com/crypto/quantum-panic-spreads-coinbase-and-binance-rush-bitcoin-hiding
+2026-12-11 | ZEC | 🔥 | UPCOMING | Cypherpunk Sets 1-for-10 Reverse Split to Hold Nasdaq Listing | https://bitcoinworld.co.in/cypherpunk-reverse-split-nasdaq/
+2026-12-11 | AAVE | 🔥 | UPCOMING | Coinbase, Ripple, and 81 crypto firms commit to post-quantum security in joint letter | https://www.crypto-reporter.com/news/coinbase-ripple-and-81-crypto-firms-commit-to-post-quantum-security-in-joint-letter-134179/
+2026-12-11 | AAVE | 🔥 | RECENT | Tokenized Treasuries Now Pay More Yield Than Aave | https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595
+2026-12-11 | AVAX | 🔥 | RECENT | Avalanche Partners With Clear Street on NYSE Tokenized Trading Platform | https://www.newsbreak.com/news/5062193944258-avalanche-partners-with-clear-street-on-nyse-tokenized-trading-platform
+2026-12-11 | AVAX | 🔥 | RECENT | AVAX One (NASDAQ: AVX) renews buyback authority for 15 more months | https://baseballnewssource.com/2026/12/10/avax-one-nasdaq-avx-renews-buyback-authority-for-15-more-months/11379682.html
+2026-12-11 | AVAX | 🔥 | RECENT | Clear Street Named Clearing Broker for Planned NYSE Tokenized-Stock Venue on Avalanche | https://econotimes.com/Clear-Street-Named-Clearing-Broker-for-Planned-NYSE-Tokenized-Stock-Venue-on-Avalanche-1785282
+2026-12-11 | AVAX | 🔥 | RECENT | Avalanche Says C-Chain Carries More Than $1.5B in Tokenized Assets | https://econotimes.com/Avalanche-Says-C-Chain-Carries-More-Than-1-5B-in-Tokenized-Assets-1785256
+2026-12-11 | AVAX | 🔥 | UPCOMING | Avalanche to Power NYSE-Affiliated Tokenized Securities Platform | https://blockchain.news/news/avalanche-nyse-tokenized-securities-platform
