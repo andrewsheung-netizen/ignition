@@ -1742,3 +1742,11 @@
 2026-12-11 | AVAX | 🔥 | RECENT | Clear Street Named Clearing Broker for Planned NYSE Tokenized-Stock Venue on Avalanche | https://econotimes.com/Clear-Street-Named-Clearing-Broker-for-Planned-NYSE-Tokenized-Stock-Venue-on-Avalanche-1785282
 2026-12-11 | AVAX | 🔥 | RECENT | Avalanche Says C-Chain Carries More Than $1.5B in Tokenized Assets | https://econotimes.com/Avalanche-Says-C-Chain-Carries-More-Than-1-5B-in-Tokenized-Assets-1785256
 2026-12-11 | AVAX | 🔥 | UPCOMING | Avalanche to Power NYSE-Affiliated Tokenized Securities Platform | https://blockchain.news/news/avalanche-nyse-tokenized-securities-platform
+2026-12-12 | ZEC | 🔥 | UPCOMING | Zcash Activates NU8 Testnet for Post-Quantum Transparent Outputs | https://econotimes.com/Zcash-Activates-NU8-Testnet-for-Post-Quantum-Transparent-Outputs-1785676
+2026-12-12 | AAVE | 🔥 | RECENT | Aave Proposes Burning 54M GHO and Raising Swap Module Capacities | https://bitcoinworld.co.in/aave-gho-burn-swap-capacities/
+2026-12-12 | AAVE | 🔥 | RECENT | Aave Price Prediction: $87.92 tests support as spot weakens while Binance Futures buyers s | https://blockchain.news/news/20261211-price-prediction-aave-8792-tests-support-as-spot-weakens
+2026-12-12 | AVAX | 🔥 | UPCOMING | Avalanche Slides 3.08% to $5.58 as Binance Futures Open Interest Rises | https://econotimes.com/Avalanche-Slides-3-08-to-5-58-as-Binance-Futures-Open-Interest-Rises-1785652
+2026-12-12 | GALA | 🔥 | UPCOMING | MEXC Launches $1M Concrete 0-Fee Gala with CT Launchpool | https://mpost.io/mexc-launches-1m-concrete-0-fee-gala-with-ct-launchpool/
+2026-12-12 | XVG | 🔥 | UPCOMING | Google launches intelligent eyewear and opens sales - Crypto Briefing | https://news.google.com/rss/articles/CBMieEFVX3lxTE03UFRPODA2Z1pXVEVYaWtPblNTS1VLNEpQWF8tTVI3aUotQTNGODBLUHZiOW5hd29BLXFZTmRqTmZuRTRtS1dMNGhDOFlURFNKREVEaHBKVG9vSFhZeURjRUNoOW9jek1CV0xqOVEzOTVZWWxzeWV3VQ?oc=5
+2026-12-12 | PORTAL | ⚠️ | RECENT | 5 Global Drug Networks Busted Across 5 States, 16 Held: Amit Shah | https://suspensecrime.com/national/5-global-drug-networks-busted-across-5-states-16-held-amit-shah
+2026-12-12 | SEI | 🔥 | RECENT | Sei Price Prediction: Holds near $0.03 as bearish momentum meets a fresh v6.8 upgrade | https://blockchain.news/news/20261211-price-prediction-sei-holds-near-003-as-bearish-momentum
