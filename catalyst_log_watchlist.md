@@ -1751,3 +1751,5 @@
 2026-12-12 | PORTAL | ⚠️ | RECENT | 5 Global Drug Networks Busted Across 5 States, 16 Held: Amit Shah | https://suspensecrime.com/national/5-global-drug-networks-busted-across-5-states-16-held-amit-shah
 2026-12-12 | SEI | 🔥 | RECENT | Sei Price Prediction: Holds near $0.03 as bearish momentum meets a fresh v6.8 upgrade | https://blockchain.news/news/20261211-price-prediction-sei-holds-near-003-as-bearish-momentum
 2026-12-12 | ZEC | 🔥 | RECENT | Crypto News Today: Bitcoin Outflow, Goldman Sachs Withdrew BTC ETF Filing, Ledger Taproot  | https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-outflow-goldman-sachs-withdrew-btc-etf-filing-ledger-taproot-flaw
+2026-12-13 | ZEC | 🔥 | UPCOMING | Crypto ETFs draw $527M as Bitcoin funds return to inflows | https://www.europesays.com/3437807/
+2026-12-13 | XVG | 🔥 | UPCOMING | Suriya launches Arun Vijay's 'Irulan' teaser | https://www.prokerala.com/news/articles/a1848013.html
