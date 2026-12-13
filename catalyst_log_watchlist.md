@@ -1753,3 +1753,5 @@
 2026-12-12 | ZEC | 🔥 | RECENT | Crypto News Today: Bitcoin Outflow, Goldman Sachs Withdrew BTC ETF Filing, Ledger Taproot  | https://www.analyticsinsight.net/news/crypto-news-today-bitcoin-outflow-goldman-sachs-withdrew-btc-etf-filing-ledger-taproot-flaw
 2026-12-13 | ZEC | 🔥 | UPCOMING | Crypto ETFs draw $527M as Bitcoin funds return to inflows | https://www.europesays.com/3437807/
 2026-12-13 | XVG | 🔥 | UPCOMING | Suriya launches Arun Vijay's 'Irulan' teaser | https://www.prokerala.com/news/articles/a1848013.html
+2026-12-13 | ZEC | 🔥 | RECENT | Zcash Activates Quantum-Resistant Upgrade as Coinbase Targets Bitcoin Security by 2027 | https://www.tekedia.com/zcash-activates-quantum-resistant-upgrade-as-coinbase-targets-bitcoin-security-by-2027/
+2026-12-13 | SNT | 🔥 | RECENT | Timon 0.1.16, for developers: background computer use, one-command upgrades, and a debugga | https://dev.to/timon-ai/timon-0116-for-developers-background-computer-use-one-command-upgrades-and-a-debuggable-2o2
