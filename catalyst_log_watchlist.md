@@ -1755,3 +1755,4 @@
 2026-12-13 | XVG | 🔥 | UPCOMING | Suriya launches Arun Vijay's 'Irulan' teaser | https://www.prokerala.com/news/articles/a1848013.html
 2026-12-13 | ZEC | 🔥 | RECENT | Zcash Activates Quantum-Resistant Upgrade as Coinbase Targets Bitcoin Security by 2027 | https://www.tekedia.com/zcash-activates-quantum-resistant-upgrade-as-coinbase-targets-bitcoin-security-by-2027/
 2026-12-13 | SNT | 🔥 | RECENT | Timon 0.1.16, for developers: background computer use, one-command upgrades, and a debugga | https://dev.to/timon-ai/timon-0116-for-developers-background-computer-use-one-command-upgrades-and-a-debuggable-2o2
+2026-12-14 | USUAL | 🔥 | RECENT | Rebuilding a tokenizer for Indian languages in a 1.57B model | https://dev.to/varundaiya/rebuilding-a-tokenizer-for-indian-languages-in-a-157b-model-1604
