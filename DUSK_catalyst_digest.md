@@ -1,4 +1,4 @@
-📅 DUSK watchlist — catalyst brief 2026-12-13
+📅 DUSK watchlist — catalyst brief 2026-12-14
 
 ⭐ DUSK (CORE)
    · no new catalysts (quiet) — watch for a 4h ignition
@@ -9,6 +9,6 @@
 📰 recent catalysts:
    🔥 ZEC [CORE] — Zcash Activates Quantum-Resistant Upgrade as Coinbase Targets Bitcoin Security b
    🔥 ZEC [CORE] — Zcash Community Vote Near-Unanimously Backs Quantum-Safe Upgrades
-   🔥 SNT [VERIFY] — Timon 0.1.16, for developers: background computer use, one-command upgrades, and
+   🔥 AVAX [CORE] — AVAX One (NASDAQ: AVX) renews buyback authority for 15 more months
 
 Catalyst = context/conviction; entry is still the 4h ignition. Not financial advice.
