@@ -1761,3 +1761,8 @@
 2026-12-15 | JUP | 🔥 | UPCOMING | Jupiter (JUP) Price Prediction: Price slips to $0.20 as Binance traders lean mixed and spo | https://blockchain.news/news/20261214-price-prediction-price-jup-slips-to-020-as-binance-traders
 2026-12-15 | INJ | 🔥 | RECENT | Injective (INJ) Price Prediction: Binance spot holds $4.85 as futures de-risk and buyers l | https://blockchain.news/news/20261214-price-prediction-inj-binance-spot-holds-485-as-futures
 2026-12-15 | SEI | 🔥 | RECENT | Sei Price Prediction: Bearish structure near $0.03, but Binance flow gauges show a fight f | https://blockchain.news/news/20261214-price-prediction-sei-bearish-structure-near-003-but-binance
+2026-12-15 | JUP | 🔥 | UPCOMING | Real Cost of Launching a Solana SPL Token + Raydium CPMM Pool in 2026 | https://dev.to/porisso/real-cost-of-launching-a-solana-spl-token-raydium-cpmm-pool-in-2026-6jl
+2026-12-15 | RAY | 🔥 | UPCOMING | Real Cost of Launching a Solana SPL Token + Raydium CPMM Pool in 2026 | https://dev.to/porisso/real-cost-of-launching-a-solana-spl-token-raydium-cpmm-pool-in-2026-6jl
+2026-12-15 | SNT | 🔥 | RECENT | NextGen Provides Corporate Update on Recent Business Operations and Centi Transaction | https://www.simcoe.com/globenewswire/nextgen-provides-corporate-update-on-recent-business-operations-and-centi-transaction/article_9c00f840-9cfc-56da-981b-d713ddd37607.html
+2026-12-15 | SEI | ⚠️ | UPCOMING | Major Upcoming Token Unlocks (as of 14 December 2026) | https://econotimes.com/Major-Upcoming-Token-Unlocks-as-of-14-December-2026-1786318
+2026-12-15 | ZRO | ⚠️ | UPCOMING | Major Upcoming Token Unlocks (as of 14 December 2026) | https://econotimes.com/Major-Upcoming-Token-Unlocks-as-of-14-December-2026-1786318
