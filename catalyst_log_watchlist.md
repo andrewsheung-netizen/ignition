@@ -1777,3 +1777,11 @@
 2026-12-16 | FORM | 🔥 | UPCOMING | The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain | https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain
 2026-12-16 | RED | 🔥 | RECENT | RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and othe | https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426
 2026-12-16 | STX | 🔥 | RECENT | Four Bonds Recap: Bitcoin Staking on Stacks in 2026 | https://www.stacks.co/blog/bitcoin-staking-four-bonds-recap-2026
+2026-12-17 | ZEC | 🔥 | RECENT | Zcash Quantum-Resistant Upgrade Arrives With Mandatory Zebra 8.0.0 Release | https://coinpedia.org/news/zcash-quantum-resistant-upgrade-arrives-with-mandatory-zebra-8-0-0-release/
+2026-12-17 | ZEC | 🔥 | RECENT | Zcash Deploys Zebra Upgrade, Clears Milestone For PQ Payments | https://menafn.com/1112124304/Zcash-Deploys-Zebra-Upgrade-Clears-Milestone-For-PQ-Payments
+2026-12-17 | AAVE | 🔥 | RECENT | Aave Price Prediction: $86.55 trades below the short-term averages as Aave Labs reports V4 | https://blockchain.news/news/20261216-price-prediction-aave-8655-trades-below-the-short-term
+2026-12-17 | AAVE | ⚠️ | RECENT | Aave Halts Token Borrowing as Debt Risks Outweigh Revenue | https://growmudra.com/news/details/863a76ba2c63cb56d4e4c40508ac3de0/aave-halts-token-borrowing-as-debt-risks-outweigh-revenue
+2026-12-17 | INJ | 🔥 | RECENT | Injective (INJ) Price Prediction: $4.76 tests a fragile pivot as Binance futures show mixe | https://blockchain.news/news/20261216-price-prediction-inj-476-tests-a-fragile-pivot-as
+2026-12-17 | AVAX | 🔥 | RECENT | Avalanche Holds at $5.58 as Long Binance Accounts Clash With Seller-Dominated Taker Flow | https://econotimes.com/Avalanche-Holds-at-5-58-as-Long-Binance-Accounts-Clash-With-Seller-Dominated-Taker-Flow-1787234
+2026-12-17 | SEI | 🔥 | RECENT | Sei Price Prediction: $0.03 holds as bearish trend meets mixed Binance positioning and a c | https://blockchain.news/news/20261216-price-prediction-sei-003-holds-as-bearish-trend-meets
+2026-12-17 | ZRO | 🔥 | UPCOMING | Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero | https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755
