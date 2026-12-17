@@ -1785,3 +1785,9 @@
 2026-12-17 | AVAX | 🔥 | RECENT | Avalanche Holds at $5.58 as Long Binance Accounts Clash With Seller-Dominated Taker Flow | https://econotimes.com/Avalanche-Holds-at-5-58-as-Long-Binance-Accounts-Clash-With-Seller-Dominated-Taker-Flow-1787234
 2026-12-17 | SEI | 🔥 | RECENT | Sei Price Prediction: $0.03 holds as bearish trend meets mixed Binance positioning and a c | https://blockchain.news/news/20261216-price-prediction-sei-003-holds-as-bearish-trend-meets
 2026-12-17 | ZRO | 🔥 | UPCOMING | Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero | https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755
+2026-12-17 | ZEC | 🔥 | UPCOMING | Zcash continues to face strong macro headwinds as it readies quantum-resistant NU8 mainnet | https://investinglive.com/cryptocurrency/zcash-continues-to-face-strong-macro-headwinds-as-it-readies-quantum-resistant-nu8-mainnet-upgrade/
+2026-12-17 | INJ | 🔥 | UPCOMING | Securitize to Integrate Three Tokenized Funds With Injective | https://www.securities.io/securitize-to-integrate-three-tokenized-funds-with-injective/
+2026-12-17 | INJ | 🔥 | RECENT | Securitize’s tokenized funds can now be used as DeFi collateral on Injective | https://biztoc.com/x/f3a66536dff2fc08
+2026-12-17 | ALGO | 🔥 | UPCOMING | Which Blockchains Can Upgrade to Post-Quantum Cryptography Without Users Moving Funds? | https://mpost.io/which-blockchains-can-upgrade-to-post-quantum-cryptography-without-users-moving-funds/
+2026-12-17 | USUAL | 🔥 | UPCOMING | Zcash continues to face strong macro headwinds as it readies quantum-resistant NU8 mainnet | https://investinglive.com/cryptocurrency/zcash-continues-to-face-strong-macro-headwinds-as-it-readies-quantum-resistant-nu8-mainnet-upgrade/
+2026-12-17 | PORTAL | ⚠️ | RECENT | Trend Micro Hacked via NemesIIS Vulnerability | https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/
