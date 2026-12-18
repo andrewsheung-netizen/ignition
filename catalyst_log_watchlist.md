@@ -1804,3 +1804,5 @@
 2026-12-18 | INJ | 🔥 | UPCOMING | Securitize Launches Three Tokenized Funds on Injective (INJ) Blockchain | https://blockchain.news/news/securitize-tokenized-funds-injective
 2026-12-18 | FORM | 🔥 | UPCOMING | Claireline 2026 Stablecoin Report Finds Institutions Expect Treasury, Collateral and Settl | https://www.financemagnates.com/thought-leadership/claireline-2026-stablecoin-report-finds-institutions-expect-treasury-collateral-and-settlement-to-lead-in-2027/
 2026-12-18 | STX | 🔥 | RECENT | Stacks (STX) Price Prediction: $0.17 pivots below key moving averages as Stacks 4.1 upgrad | https://blockchain.news/news/20261217-price-prediction-stx-017-pivots-below-key-moving-averages
+2026-12-18 | ZEC | 🔥 | UPCOMING | Crypto News Today: Bitcoin Outflow, Zcash Launches NU8 Upgrade, PEPE Extends Recovery | https://www.analyticsinsight.net/cryptocurrency-analytics-insight/crypto-news-today-bitcoin-outflow-zcash-launches-nu8-upgrade-pepe-extends-recovery
+2026-12-18 | AVAX | 🔥 | UPCOMING | Avalanche Launches Quill for Post-Quantum Blockchain Security | https://blockchain.news/news/avalanche-quill-post-quantum-security
