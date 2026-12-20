@@ -1827,3 +1827,13 @@
 2026-12-19 | ALGO | 🔥 | RECENT | Splendor Labs Establishes Post-Quantum Blockchain Leadership as Major Networks Accelerate  | https://globalfintechseries.com/digital-asset-management/splendor-labs-establishes-post-quantum-blockchain-leadership-as-major-networks-accelerate-security-upgrades/
 2026-12-19 | SNT | ⚠️ | RECENT | How Should Solo Devs Handle a WhatsApp Business API Outage? | https://dev.to/guang_diyuzhi_74b0fec2c09/how-should-solo-devs-handle-a-whatsapp-business-api-outage-4df2
 2026-12-19 | ZRO | ⚠️ | RECENT | Blockchain Interoperability Explained: How Bridges Work and Why They Keep Getting Hacked | https://dev.to/kate_steeleeee/blockchain-interoperability-explained-how-bridges-work-and-why-they-keep-getting-hacked-bk1
+2026-12-20 | AAVE | 🔥 | UPCOMING | Aave Weighs $53M Treasury Use to Clear Kelp Bad Debt | https://bitcoinworld.co.in/aave-weighs-53m-treasury-use-to-clear-kelp-bad-debt/
+2026-12-20 | AAVE | ⚠️ | UPCOMING | Aave DAO Considers Proposal to Commit $53 Million to Close Deficit From April Exploit | https://news.bitcoin.com/altcoins/aave-dao-could-commit-53-million-close-deficit-april-exploit/
+2026-12-20 | AAVE | 🔥 | UPCOMING | Aave Considers $53M Treasury Move To Repay Kelp Debt On Ethereum | https://menafn.com/1112139326/Aave-Considers-53M-Treasury-Move-To-Repay-Kelp-Debt-On-Ethereum
+2026-12-20 | JUP | 🔥 | RECENT | Most airdrops aren't worth opening | https://dev.to/onuorah17200513/most-airdrops-arent-worth-opening-k1g
+2026-12-20 | AVAX | 🔥 | UPCOMING | Avalanche Treasury Doubles Buyback To $20 Million - Valuewalk | https://menafn.com/1112138968/Avalanche-Treasury-Doubles-Buyback-To-20-Million-Valuewalk
+2026-12-20 | TURBO | 🔥 | RECENT | Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027 | https://au.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883581/
+2026-12-20 | GALA | ⚠️ | RECENT | Gala bridge hit by suspected exploit as 1.4 billion GALA minted | https://bitcoinworld.co.in/gala-bridge-hit-by-suspected-exploit-as-1-4-billion-gala-minted/
+2026-12-20 | GALA | ⚠️ | RECENT | Gala Games Bridge Hacked: $5.8M Exploit Mints 3.5B GALA Tokens | https://coinpedia.org/news/gala-games-bridge-hacked-5-8m-exploit-mints-3-5b-gala-tokens/
+2026-12-20 | GALA | ⚠️ | RECENT | GALA falls 22% after suspected bridge exploit mints 1.4 billion tokens | https://cryptonews.mobile/news/gala-bridge-exploit-mints-14-billion-tokens
+2026-12-20 | SEI | 🔥 | UPCOMING | Sei Opens Giga Public Testnet To Test High-Performance Onchain Trading Infrastructure | https://menafn.com/1112141502/Sei-Opens-Giga-Public-Testnet-To-Test-High-Performance-Onchain-Trading-Infrastructure
