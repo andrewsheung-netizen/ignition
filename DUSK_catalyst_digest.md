@@ -12,6 +12,7 @@
    ⚠️ AAVE [CORE] — Aave Weighs $53M Treasury Contribution to Clear Kelp Exploit Debt https://us.headtopics.com/news/aave-weighs-53m-treasury-contribution-to-clear-kelp-90856004
    🔥 WLD [CORE] — Worldcoin (WLD) Price Prediction: Price rebounds to $0.22 as Binance futures tri https://blockchain.news/news/20261218-price-prediction-price-wld-rebounds-to-022-as-binance-futures
    🔥 AVAX [CORE] — Avalanche Treasury Doubles Buyback To $20 Million - Valuewalk https://menafn.com/1112138968/Avalanche-Treasury-Doubles-Buyback-To-20-Million-Valuewalk
+   🔥 FORM [CORE] — The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain
    🔥 SEI [WATCH] — Sei Opens Giga Public Testnet To Test High-Performance Onchain Trading Infrastru https://menafn.com/1112141502/Sei-Opens-Giga-Public-Testnet-To-Test-High-Performance-Onchain-Trading-Infrastructure
    🔥 SEI [WATCH] — Sei Price Prediction: Giga testnet launch meets a flat Binance tape https://blockchain.news/news/20261218-price-prediction-sei-giga-testnet-launch-meets-a-flat
 
