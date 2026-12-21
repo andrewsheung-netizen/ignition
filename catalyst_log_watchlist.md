@@ -1842,3 +1842,4 @@
 2026-12-21 | GALA | ⚠️ | UPCOMING | Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist a | https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215
 2026-12-21 | PORTAL | 🔥 | RECENT | I fed our alert email template 19 awkward listings: it escapes four characters, passes eve | https://dev.to/daniel_pertu/i-fed-our-alert-email-template-19-awkward-listings-it-escapes-four-characters-passes-every-url-5bm4
 2026-12-21 | SEI | 🔥 | UPCOMING | Sei Giga testnet goes public with multi-proposer consensus aimed at Wall Street-scale toke | https://egamers.io/sei-giga-testnet-goes-public-with-multi-proposer-consensus-aimed-at-wall-street-scale-tokenized-markets/
+2026-12-21 | FORM | 🔥 | RECENT | Selling Bitcoin on Coinbase in 2027? Here’s what the new tax rules mean | https://crypto.news/coinbase-w9-deadline-24-percent-crypto-tax-withholding/
