@@ -1850,3 +1850,5 @@
 2026-12-22 | AVAX | 🔥 | RECENT | Avalanche (AVAX) Price Prediction: ETF registration effective date lands as AVAX holds $5. | https://blockchain.news/news/20261221-price-prediction-avax-etf-registration-effective-date-lands-as
 2026-12-22 | GALA | ⚠️ | RECENT | Gala Price Prediction: Bridge-exploit pressure keeps GALA pinned under heavy bearish struc | https://blockchain.news/news/20261221-price-prediction-gala-bridge-exploit-pressure-keeps-gala-pinned
 2026-12-22 | GALA | ⚠️ | RECENT | Compromised key sparks nine-minute tug-of-war in $4.5 million Gala Games bridge drain | https://www.crypto-reporter.com/news/compromised-key-sparks-nine-minute-tug-of-war-in-4-5-million-gala-games-bridge-drain-134658/
+2026-12-22 | PORTAL | ⚠️ | RECENT | Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser | https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html
+2026-12-22 | STX | ⚠️ | RECENT | FxWirePro- Major Token Unlocks | https://econotimes.com/FxWirePro-Major-Token-Unlocks-1788501
