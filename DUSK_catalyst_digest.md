@@ -1,20 +1,24 @@
-📅 DUSK watchlist — catalyst brief 2026-12-23
+📅 DUSK watchlist — catalyst brief 2026-12-24
 
 ⭐ DUSK (CORE)
    · no new catalysts (quiet) — watch for a 4h ignition
 
 🔭 UPCOMING CATALYSTS (watchlist):
    🔥 ZEC [CORE] — Crypto ETFs draw $527M as Bitcoin funds return to inflows https://www.europesays.com/3437807/
-   ⚠️ BONK [CORE] — ZachXBT Refused to Investigate the Hylo Exploit. So I Built an AI Forensics Agen https://dev.to/johnsonbrightt/zachxbt-refused-to-investigate-the-hylo-exploit-so-i-built-an-ai-forensics-agent-that-proves-its-g4i
-   ⚠️ JTO [VERIFY] — ZachXBT Refused to Investigate the Hylo Exploit. So I Built an AI Forensics Agen https://dev.to/johnsonbrightt/zachxbt-refused-to-investigate-the-hylo-exploit-so-i-built-an-ai-forensics-agent-that-proves-its-g4i
-   ⚠️ JUP [CORE] — ZachXBT Refused to Investigate the Hylo Exploit. So I Built an AI Forensics Agen https://dev.to/johnsonbrightt/zachxbt-refused-to-investigate-the-hylo-exploit-so-i-built-an-ai-forensics-agent-that-proves-its-g4i
-   ⚠️ RAY [VERIFY] — ZachXBT Refused to Investigate the Hylo Exploit. So I Built an AI Forensics Agen https://dev.to/johnsonbrightt/zachxbt-refused-to-investigate-the-hylo-exploit-so-i-built-an-ai-forensics-agent-that-proves-its-g4i
+   🔥 AAVE [CORE] — Aave Launches Migration Tool for Eligible V3 Lending Positions https://econotimes.com/Aave-Launches-Migration-Tool-for-Eligible-V3-Lending-Positions-1788895
+   🔥 JUP [CORE] — Jupiter DAO opens vote to halve JUP staking rewards or end them https://cryptonews.mobile/news/jupiter-dao-vote-halve-jup-staking-rewards
+   🔥 INJ [CORE] — Neuberger Securitize High Income Tokenized Fund Launches on Injective (INJ) https://blockchain.news/news/neuberger-securitize-hinc-launches-on-injective
+   🔥 SEI [WATCH] — Sei Price Prediction: $0.03 holds as Giga testnet, yieldcoin integration and fut https://blockchain.news/news/20261223-price-prediction-sei-003-holds-as-giga-testnet-yieldcoin
 
 📰 recent catalysts:
-   ⚠️ ZEC [CORE] — Zcash Faces Possible EU Delistings Under Money Laundering Rules
-   🔥 FET [CORE] — Fetch.ai (FET) Price Prediction: $0.08 holds as Binance futures show short cover
-   🔥 INJ [CORE] — Injective (INJ) Price Prediction: $5.04 holds above pivot as momentum stays soft
+   🔥 ZEC [CORE] — Crypto Daily Update: Tokenized Assets Surge 128% Amid Extreme Fear and Divergent
+   🔥 JTO [VERIFY] — Crypto Daily Update: Tokenized Assets Surge 128% Amid Extreme Fear and Divergent
+   🔥 ALGO [CORE] — Crypto Daily Update: Tokenized Assets Surge 128% Amid Extreme Fear and Divergent
+   ⚠️ GALA [VERIFY] — Gala Price Prediction: Oversold, but Binance futures still show fragile position
+   ⚠️ GALA [VERIFY] — GALA Price Crashes 22% After Hacker Mints 188 Billion Tokens Across Gala Games B
    ⚠️ GALA [VERIFY] — Gala Price Prediction: Exploit fallout leaves GALA oversold but still under pres
+   🔥 SNT [VERIFY] — Crypto Payment Gateway Integration in PHP and Laravel
+   🔥 SNT [VERIFY] — U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment
    🔥 SEI [WATCH] — Sei Approves Post-Quantum Upgrade Without Moving Funds
 
 Catalyst = context/conviction; entry is still the 4h ignition. Not financial advice.
