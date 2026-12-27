@@ -1891,3 +1891,5 @@
 2026-12-27 | AVAX | 🔥 | RECENT | Avalanche (AVAX) Price Prediction: $5.79 holds the line as Binance Futures turns mildly co | https://blockchain.news/news/20261226-price-prediction-avax-579-holds-the-line-as-binance
 2026-12-27 | FORM | ⚠️ | UPCOMING | Florida caretaker, 70, accused of draining disabled client’s $330K inheritance to buy cryp | https://moneywise.com/news/top-stories/florida-caretaker-disabled-client-inheritance-crypto
 2026-12-27 | SNT | ⚠️ | UPCOMING | How to Catch Leaked Solana id.json Keypairs & Wallet Drainers Inside Cursor / VS Code | https://dev.to/beyrami1998/how-to-catch-leaked-solana-idjson-keypairs-wallet-drainers-inside-cursor-vs-code-4i5h
+2026-12-27 | XAI | 🔥 | RECENT | SpaceX acquires Cursor for $60B: the AI coding war just escalated | https://dev.to/kawsarlog/spacex-acquires-cursor-for-60b-the-ai-coding-war-just-escalated-1i5
+2026-12-27 | STX | 🔥 | RECENT | SpaceX acquires Cursor for $60B: the AI coding war just escalated | https://dev.to/kawsarlog/spacex-acquires-cursor-for-60b-the-ai-coding-war-just-escalated-1i5
