@@ -1894,3 +1894,10 @@
 2026-12-27 | XAI | 🔥 | RECENT | SpaceX acquires Cursor for $60B: the AI coding war just escalated | https://dev.to/kawsarlog/spacex-acquires-cursor-for-60b-the-ai-coding-war-just-escalated-1i5
 2026-12-27 | STX | 🔥 | RECENT | SpaceX acquires Cursor for $60B: the AI coding war just escalated | https://dev.to/kawsarlog/spacex-acquires-cursor-for-60b-the-ai-coding-war-just-escalated-1i5
 2026-12-28 | SNT | ⚠️ | RECENT | Coinbase Hacked on Christmas: Deposit Bug Exploited, Funds Pursued | https://suspensecrime.com/business/coinbase-hacked-on-christmas-deposit-bug-exploited-funds-pursued
+2026-12-29 | ZEC | 🔥 | RECENT | Zcash Price Rally Gains Steam as ETF Inflows Hit $20.5M: Is $840 Next? | https://coinpedia.org/price-analysis/zcash-price-rally-gains-steam-as-etf-inflows-hit-20-5m-is-840-next/
+2026-12-29 | ZEC | 🔥 | RECENT | Zcash Trades Below $800 on Binance Spot Market After 24-Hour Decline | https://econotimes.com/Zcash-Trades-Below-800-on-Binance-Spot-Market-After-24-Hour-Decline-1790064
+2026-12-29 | ZEC | 🔥 | RECENT | Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown | https://us.headtopics.com/news/bitcoin-etfs-see-282-million-christmas-eve-rebound-while-91077227
+2026-12-29 | AAVE | 🔥 | UPCOMING | Aave Authorizes Treasury Funds to Address Ethereum Lending Deficit | https://econotimes.com/Aave-Authorizes-Treasury-Funds-to-Address-Ethereum-Lending-Deficit-1790002
+2026-12-29 | WLD | 🔥 | RECENT | Worldcoin (WLD) Price Prediction: $0.24 holds above the 20-day average as Binance flows st | https://blockchain.news/news/20261228-price-prediction-wld-024-holds-above-the-20-day
+2026-12-29 | XAI | 🔥 | UPCOMING | Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On Tuesday With An Artificial Analysis Sc | https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60/
+2026-12-29 | XAI | ⚠️ | RECENT | North Korean hackers breach Binance months before $6 billion heist using AI tools from Goo | https://completeaitraining.com/news/north-korean-hackers-breach-binance-months-before-6-billion/
