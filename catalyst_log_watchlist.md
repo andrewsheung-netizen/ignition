@@ -1916,3 +1916,4 @@
 2026-12-31 | JUP | 🔥 | UPCOMING | UK FINANCIAL LTD ALLOCATES 560 MILLION UKFLMS TO JUPITER LOCKUP AND STAKING REWARDS, TARGE | http://www.streetinsider.com/Binary+News+Network/UK+FINANCIAL+LTD+ALLOCATES+560+MILLION+UKFLMS+TO+JUPITER+LOCKUP+AND+STAKING+REWARDS,+TARGETING+NEARLY+60%25+REDUCTION+IN+CIRCULATING+SUPPLY/27524670.html
 2026-12-31 | INJ | 🔥 | UPCOMING | Injective Launches Injective One to Bring Crypto and Tokenized Assets Into One App | https://www.newsbreak.com/news/5098480053099-injective-launches-injective-one-to-bring-crypto-and-tokenized-assets-into-one-app
 2026-12-31 | ALGO | 🔥 | RECENT | Algorand Trades at $0.1145 After 4.14% Hourly Gain on Binance | https://econotimes.com/Algorand-Trades-at-0-1145-After-4-14-Hourly-Gain-on-Binance-1790543
+2026-12-31 | AAVE | 🔥 | UPCOMING | Aave Uses Treasury Assets to Cover Remaining WETH Bad Debt | https://econotimes.com/Aave-Uses-Treasury-Assets-to-Cover-Remaining-WETH-Bad-Debt-1790788
