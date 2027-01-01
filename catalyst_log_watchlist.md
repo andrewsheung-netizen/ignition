@@ -1920,3 +1920,5 @@
 2027-01-01 | ZEC | 🔥 | RECENT | Zcash Price Surges Above $1,000 as ETF Demand Fuels Bullish 2027 Outlook | https://coinpedia.org/price-analysis/zcash-price-surges-above-1000-as-etf-demand-fuels-bullish-2027-outlook/
 2027-01-01 | AAVE | ⚠️ | RECENT | Aave clears $83.7 million Ethereum bad debt from Kelp exploit | https://cryptonews.mobile/news/aave-clears-ethereum-bad-debt-kelp-exploit
 2027-01-01 | TURBO | 🔥 | RECENT | Upbit Lists 2 Meme Coins, and One Jumps 25% in Minutes | https://biztoc.com/x/0a0f3927328e5f96
+2027-01-01 | INJ | 🔥 | UPCOMING | Injective in 2026: From ETF Bell to $2B RWAs | https://coinpedia.org/news/injective-in-2026-from-etf-bell-to-2b-rwas/
+2027-01-01 | PORTAL | 🔥 | RECENT | New Year 2027 scam alert: Digital arrest calls, malcious APK files, fake investment offers | https://economictimes.indiatimes.com/news/new-updates/new-year-2027-scam-alert-digital-arrest-calls-malcious-apk-files-fake-investment-offers-and-upi-frauds-you-must-watch-out-for/articleshow/137204473.cms
