@@ -1917,3 +1917,6 @@
 2026-12-31 | INJ | 🔥 | UPCOMING | Injective Launches Injective One to Bring Crypto and Tokenized Assets Into One App | https://www.newsbreak.com/news/5098480053099-injective-launches-injective-one-to-bring-crypto-and-tokenized-assets-into-one-app
 2026-12-31 | ALGO | 🔥 | RECENT | Algorand Trades at $0.1145 After 4.14% Hourly Gain on Binance | https://econotimes.com/Algorand-Trades-at-0-1145-After-4-14-Hourly-Gain-on-Binance-1790543
 2026-12-31 | AAVE | 🔥 | UPCOMING | Aave Uses Treasury Assets to Cover Remaining WETH Bad Debt | https://econotimes.com/Aave-Uses-Treasury-Assets-to-Cover-Remaining-WETH-Bad-Debt-1790788
+2027-01-01 | ZEC | 🔥 | RECENT | Zcash Price Surges Above $1,000 as ETF Demand Fuels Bullish 2027 Outlook | https://coinpedia.org/price-analysis/zcash-price-surges-above-1000-as-etf-demand-fuels-bullish-2027-outlook/
+2027-01-01 | AAVE | ⚠️ | RECENT | Aave clears $83.7 million Ethereum bad debt from Kelp exploit | https://cryptonews.mobile/news/aave-clears-ethereum-bad-debt-kelp-exploit
+2027-01-01 | TURBO | 🔥 | RECENT | Upbit Lists 2 Meme Coins, and One Jumps 25% in Minutes | https://biztoc.com/x/0a0f3927328e5f96
