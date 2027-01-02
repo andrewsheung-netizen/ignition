@@ -417,3 +417,4 @@
 2026-12-31 | DUSK | no new catalysts
 2027-01-01 | DUSK | no new catalysts
 2027-01-01 | DUSK | no new catalysts
+2027-01-02 | DUSK | no new catalysts

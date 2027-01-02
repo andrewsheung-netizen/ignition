@@ -1922,3 +1922,6 @@
 2027-01-01 | TURBO | 🔥 | RECENT | Upbit Lists 2 Meme Coins, and One Jumps 25% in Minutes | https://biztoc.com/x/0a0f3927328e5f96
 2027-01-01 | INJ | 🔥 | UPCOMING | Injective in 2026: From ETF Bell to $2B RWAs | https://coinpedia.org/news/injective-in-2026-from-etf-bell-to-2b-rwas/
 2027-01-01 | PORTAL | 🔥 | RECENT | New Year 2027 scam alert: Digital arrest calls, malcious APK files, fake investment offers | https://economictimes.indiatimes.com/news/new-updates/new-year-2027-scam-alert-digital-arrest-calls-malcious-apk-files-fake-investment-offers-and-upi-frauds-you-must-watch-out-for/articleshow/137204473.cms
+2027-01-02 | ZEC | ⚠️ | RECENT | Crypto Market Faces Fresh Concerns as Hacker Dumps $7.9M in TAO and Zcash Co-Founder Warns | https://www.tekedia.com/crypto-market-faces-fresh-concerns-as-hacker-dumps-7-9m-in-tao-and-zcash-co-founder-warns-of-privacy-pool-vulnerabilities/
+2027-01-02 | AVAX | 🔥 | RECENT | Avalanche (AVAX) Price Prediction: $5.54 tests support after a bearish MA stack, but Binan | https://blockchain.news/news/20270101-price-prediction-avax-554-tests-support-after-a-bearish
+2027-01-02 | STX | 🔥 | RECENT | MCP Re-Declaration: Least Privilege Doesn't Port — The Connection Moves, The Grant Doesn't | https://dev.to/buildloops/mcp-re-declaration-least-privilege-doesnt-port-the-connection-moves-the-grant-doesnt-39ng
