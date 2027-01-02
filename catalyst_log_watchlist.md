@@ -1925,3 +1925,4 @@
 2027-01-02 | ZEC | ⚠️ | RECENT | Crypto Market Faces Fresh Concerns as Hacker Dumps $7.9M in TAO and Zcash Co-Founder Warns | https://www.tekedia.com/crypto-market-faces-fresh-concerns-as-hacker-dumps-7-9m-in-tao-and-zcash-co-founder-warns-of-privacy-pool-vulnerabilities/
 2027-01-02 | AVAX | 🔥 | RECENT | Avalanche (AVAX) Price Prediction: $5.54 tests support after a bearish MA stack, but Binan | https://blockchain.news/news/20270101-price-prediction-avax-554-tests-support-after-a-bearish
 2027-01-02 | STX | 🔥 | RECENT | MCP Re-Declaration: Least Privilege Doesn't Port — The Connection Moves, The Grant Doesn't | https://dev.to/buildloops/mcp-re-declaration-least-privilege-doesnt-port-the-connection-moves-the-grant-doesnt-39ng
+2027-01-02 | PORTAL | ⚠️ | RECENT | France Halts Tax and Driver’s License Portals Following Major Cyberattacks | https://112.ua/en/francia-prizupinila-robotu-podatkovogo-portalu-ta-sistemi-vodijskih-posvidcen-cerez-kiberataki-208490
